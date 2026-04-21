@@ -1,0 +1,20 @@
+TABELLA: CARS (Auto usate in vendita)
+
+-id                     -BIGINT         -NOTNULL,UNIQUE,AUTO_ICREMENT
+-brand                  -VARCHAR(50)    -NOTNULL
+-model                  -CHAR(30)       -NOTNULL
+-version                -CHAR(100)      -NOTNULL,DEAULT(VERSION UNKNOW)
+-registration_year      -YEAR           -NULL
+-mileage                -INT            -NOTNULL,DEFAULT(MILEAGE UNKNOW)
+-fuel_type              -VARCHAR(10)    -NOTNULL,DEFAUL(FUEL TYPE UNKNOW)
+-transmission            -CHAR(10)      -NULL
+-engine_capacity        -VARCHAR(6)     -NOTNULL,DEFAUL(ENGINE_CAPACITY UNKNOW)
+-horse_power            -VARCHAR(6)     -NOTNULL,DEFAUL(HORSE POWER UNKNOW)
+-doors                  -VARCHAR(6)     -NULL
+-seats                  -VARCHAR(6)     -NULL
+-color                  -VARCHAR(15)    -NOTNULL,DEFAUL(COLOR UNKNOW)
+-price                  -DECIMAL(I,D)   -NOTNULL
+-plate                  -CHAR(7)        -UNIQUE
+-condition_status       -TEXT           -NOTNULL
+-availability_status    -VARCHAR(15)    -NOTNULL,DEFAULT(UNKNOW)
+-description            -TEXT           -NOTNULL
